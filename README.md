@@ -143,12 +143,3 @@ why the depth law (β × depth) is the right way to compare price impact across 
 * A tiny positive out-of-sample R² can still be real, but trading costs (the bid-ask spread) would
   likely eat it. Say that.
 
-## Questions to be ready for in an interview
-
-* Walk through e_n for a bid price increase, a bid price decrease, and an unchanged bid.
-* Why do a market sell order and a bid cancellation count the same way?
-* Why does the slope scale with 1 / (2 × depth)? Where does the 2 come from?
-* Why is the paper's relation not a trading signal by itself?
-* Why can't you shuffle the data for the predictive test?
-* Why might crypto results differ? (24/7 trading, tiny tick size relative to price, bots, 50 ms batching)
-* What's errors-in-variables, and how could it bias λ? (See the note in `ofi/simulate.py`.)
